@@ -1,0 +1,11 @@
+#
+##
+
+tutorial link https://aws.amazon.com/blogs/awsmarketplace/setting-up-openvpn-access-server-in-amazon-vpc/?utm_source=copilot.com
+
+elastic ip address
+
+the instance uses the ubuntu default username, not `openvpn` to login
+ssh login: `ssh -i 'KeyPair.pem' ubuntu@ip.in.question`
+
+Missing ports in the created security group???
